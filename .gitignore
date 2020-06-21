@@ -1,0 +1,5 @@
+#Le gitignore pour les fichiers de build
+.pio
+
+#Pour CLION
+.idea/
